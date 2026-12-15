@@ -1,0 +1,7 @@
+# Настройки внешнего вида Streamlit; логика модели от них не зависит.
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FA"
+textColor = "#1F2937"
