@@ -61,3 +61,8 @@
 
 ## 9. Ссылка на приложение
 
+Работающее приложение Streamlit Community Cloud: **[открыть Car Price Prediction](https://car-price-prediction-wjnow7sznpzhcs4udtsnzd.streamlit.app/)**.
+
+Проверка: приложение открывается в приватном окне без авторизации, отображает EDA, принимает CSV, строит прогнозы и показывает коэффициенты.
+
+
