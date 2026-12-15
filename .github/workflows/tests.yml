@@ -1,0 +1,33 @@
+# Автоматически проверяем код на GitHub после каждого push или PR.
+name: Python tests
+
+# workflow_dispatch позволяет запустить проверку вручную на GitHub.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    # Ubuntu runner — стандартная среда GitHub Actions.
+    runs-on: ubuntu-latest
+    steps:
+      # Забираем код и сохранённый pickle из репозитория.
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Версия Python соответствует окружению Colab при экспорте.
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+
+      # Устанавливаем те же версии numpy, pandas, sklearn, что в Colab.
+      - name: Install app dependencies
+        run: python -m pip install -r requirements.txt
+
+      # Все тесты проверяют схему признаков и эталонные цены ноутбука.
+      - name: Run pytest
+        run: python -m pytest -q
