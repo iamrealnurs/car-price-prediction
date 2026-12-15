@@ -1,5 +1,8 @@
 # Car Price Prediction
 
+**[Открыть интерактивное Streamlit-приложение](https://car-price-prediction-wjnow7sznpzhcs4udtsnzd.streamlit.app/)**
+
+
 Учебный проект по предсказанию стоимости подержанных автомобилей на основе домашнего задания HSE AI.
 
 ## Возможности
