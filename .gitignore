@@ -1,1 +1,16 @@
 resources/*
+
+# Автоматически генерируемый кеш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Кеш автоматических тестов
+.pytest_cache/
+
+# Локальное виртуальное окружение
+venv/
+.venv/
+
+# Секретные настройки Streamlit
+.streamlit/secrets.toml
