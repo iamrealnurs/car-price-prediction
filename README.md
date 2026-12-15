@@ -2,6 +2,8 @@
 
 **[Открыть интерактивное Streamlit-приложение](https://car-price-prediction-wjnow7sznpzhcs4udtsnzd.streamlit.app/)**
 
+**[GitHub-репозиторий](https://github.com/iamrealnurs/car-price-prediction)**
+
 
 Учебный проект по предсказанию стоимости подержанных автомобилей на основе домашнего задания HSE AI.
 
